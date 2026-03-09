@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "A novel set in the Roaring Twenties that tells the story of Jay Gatsby's unrequited love for Daisy Buchanan, exploring themes of wealth, society, and the American Dream.",
+    "category": "Fiction",
+    "fileUrl": "/uploads/dummy_gatsby.pdf",
+    "createdAt": {"$date": "2023-05-10T12:00:00Z"},
+    "updatedAt": {"$date": "2023-05-10T12:00:00Z"}
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "description": "A Handbook of Agile Software Craftsmanship. Even bad code can function. But if code isn't clean, it can bring a development organization to its knees.",
+    "category": "Technology",
+    "fileUrl": "/uploads/dummy_cleancode.pdf",
+    "createdAt": {"$date": "2023-06-15T09:30:00Z"},
+    "updatedAt": {"$date": "2023-06-15T09:30:00Z"}
+  },
+  {
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "description": "An exploration of how biology and history have defined us and enhanced our understanding of what it means to be human from the Stone Age to the modern era.",
+    "category": "History",
+    "fileUrl": "/uploads/dummy_sapiens.pdf",
+    "createdAt": {"$date": "2023-08-22T14:45:00Z"},
+    "updatedAt": {"$date": "2023-08-22T14:45:00Z"}
+  },
+  {
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "description": "A popular science book that covers a broad range of scientific topics, including the origin of life and a perspective of our place in the universe.",
+    "category": "Science",
+    "fileUrl": "/uploads/dummy_cosmos.pdf",
+    "createdAt": {"$date": "2024-01-05T10:15:00Z"},
+    "updatedAt": {"$date": "2024-01-05T10:15:00Z"}
+  }
+]
